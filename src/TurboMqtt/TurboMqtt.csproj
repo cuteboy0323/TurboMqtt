@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <Tags>mqtt, iot, mqtt 3.1.1, mqtt 5.0, akka.net</Tags>
+        <Description>The fastest Message Queue Telemetry Transport (MQTT) client for .NET.</Description>
+    </PropertyGroup>
+
+    <!-- AOT compatibility -->
+    <PropertyGroup>
+        <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net10.0'))">true</IsAotCompatible>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Akka" />
+      <PackageReference Include="Akka.Streams" />
+      <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+      <PackageReference Include="OpenTelemetry.Api.ProviderBuilderExtensions" />
+    </ItemGroup>
+
+</Project>
